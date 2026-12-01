@@ -91,7 +91,9 @@ Do not use `focus:ring-*` or `focus:outline-none`. In Tailwind v4,
 ## Surfaces and layout
 
 - Every page sits on `bg-mesh`: the dark grey page surface with a soft
-  blue/violet/sky gradient mesh and a fine grain.
+  blue/violet/sky gradient mesh and a fine grain. The gradient drifts slowly
+  over a 16-second loop; the grain stays still. Reduced-motion preferences
+  keep the background static.
 - Room page: header and participant sidebar sit directly on the background as
   one frame. The voting area (deck, results, observer notice) is one raised
   card (`rounded-card border-line bg-surface-raised`). Do not nest bordered

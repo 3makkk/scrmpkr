@@ -19,7 +19,7 @@ export default function App() {
   return (
     <AuthProvider>
       <RoomProvider>
-        <div className="bg-mesh min-h-screen">
+        <div className="bg-mesh motion-safe:animate-gradient-drift min-h-screen">
           <BrowserRouter>
             <AnimatedRoutes />
           </BrowserRouter>

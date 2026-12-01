@@ -60,6 +60,26 @@
   --animate-float: float 3s ease-in-out infinite;
   --animate-glow-pulse: glow-pulse 2s ease-in-out infinite;
   --animate-shimmer: shimmer 1.5s linear infinite;
+  --animate-gradient-drift: gradient-drift 16s ease-in-out infinite;
+
+  @keyframes gradient-drift {
+    0%,
+    100% {
+      background-position: 0% 0%, 100% 0%, 50% 100%;
+    }
+    20% {
+      background-position: 70% 10%, 80% 70%, 0% 60%;
+    }
+    40% {
+      background-position: 100% 100%, 0% 100%, 100% 0%;
+    }
+    60% {
+      background-position: 30% 80%, 20% 20%, 80% 70%;
+    }
+    80% {
+      background-position: 0% 40%, 70% 50%, 20% 30%;
+    }
+  }
 
   @keyframes fade-in-scale {
     0% {
@@ -179,21 +199,24 @@
   background-color: var(--color-surface-page);
   background-image:
     radial-gradient(
-      ellipse 60% 50% at 8% 0%,
+      ellipse 60% 50% at 30% 25%,
       rgb(59 130 246 / 0.18),
       transparent 70%
     ),
     radial-gradient(
-      ellipse 50% 45% at 95% 12%,
+      ellipse 50% 45% at 70% 30%,
       rgb(139 92 246 / 0.13),
       transparent 70%
     ),
     radial-gradient(
-      ellipse 60% 50% at 70% 100%,
+      ellipse 60% 50% at 50% 75%,
       rgb(14 165 233 / 0.1),
       transparent 70%
     );
   background-attachment: fixed;
+  background-size: 140% 140%;
+  background-position: 0% 0%, 100% 0%, 50% 100%;
+  background-repeat: no-repeat;
 
   &::before {
     content: "";

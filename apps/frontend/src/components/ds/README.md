@@ -23,6 +23,7 @@ Animations are defined once in `apps/frontend/src/index.css` as Tailwind v4 them
 | `animate-float` | Continuous floating loop |
 | `animate-glow-pulse` | Continuous glow pulse |
 | `animate-shimmer` | Continuous shimmer loop |
+| `motion-safe:animate-gradient-drift` | Slow background gradient drift, disabled for reduced motion |
 
 Hover, focus and selected feedback comes from the shared bundles in `states.ts` (`hoverSurface`, `focusRing`, `selectedSurface`); see `docs/DESIGN_PRINCIPLES.md` for the rules.
 
