@@ -17,8 +17,8 @@
   "keywords": [],
   "license": "MIT",
   "dependencies": {
-    "@sentry/react": "^11.15.0",
-    "@sentry/vite-plugin": "^11.15.0",
+    "@sentry/react": "^11.23.0",
+    "@sentry/vite-plugin": "^11.23.0",
     "canvas-confetti": "^1.9.4",
     "clsx": "^2.1.1",
     "react": "19.3.1",
@@ -47,7 +47,7 @@
     "storybook": "^11.0.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }
