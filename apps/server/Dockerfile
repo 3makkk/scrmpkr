@@ -1,5 +1,5 @@
 # Server Dockerfile (multi-stage, pnpm workspaces)
-FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS base
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS base
 WORKDIR /app
 RUN npm install -g corepack@latest && corepack enable
 
@@ -21,7 +21,7 @@ RUN pnpm --filter '{./apps/server}...' build
 # Create a pruned, production-only deploy directory for the server
 RUN pnpm --filter ./apps/server deploy --prod /app/server-deploy
 
-FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS runner
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 # The deploy directory contains server package files and pruned node_modules
