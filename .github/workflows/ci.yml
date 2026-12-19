@@ -41,8 +41,6 @@ jobs:
   test-storybook:
     name: Storybook Tests
     runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.65.0-noble
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -59,6 +57,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build shared packages
         run: pnpm --filter ./packages/shared build
+      - name: Install Chromium and system dependencies
+        run: pnpm --filter frontend exec playwright install --with-deps chromium
       - name: Run Storybook tests
         run: pnpm --filter frontend test-storybook
 
