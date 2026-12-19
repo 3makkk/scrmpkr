@@ -17,8 +17,8 @@
   "keywords": [],
   "license": "MIT",
   "dependencies": {
-    "@sentry/react": "^11.15.0",
-    "@sentry/vite-plugin": "^11.15.0",
+    "@sentry/react": "^11.27.0",
+    "@sentry/vite-plugin": "^11.27.0",
     "canvas-confetti": "^1.9.4",
     "clsx": "^2.1.1",
     "react": "19.3.1",
@@ -41,13 +41,13 @@
     "@vitest/browser-playwright": "^5.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "babel-plugin-react-compiler": "^1.0.0",
-    "jsdom": "^31.0.1",
-    "playwright": "^1.65.1",
+    "jsdom": "^31.3.0",
+    "playwright": "^1.66.0",
     "postcss": "^8.5.34",
     "storybook": "10.6.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
