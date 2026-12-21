@@ -44,7 +44,7 @@
     "jsdom": "^31.3.0",
     "playwright": "^1.66.0",
     "postcss": "^8.5.34",
-    "storybook": "10.6.8",
+    "storybook": "11.0.7",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.4",
